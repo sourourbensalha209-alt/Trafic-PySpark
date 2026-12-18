@@ -1,0 +1,30 @@
+{
+  "medians": {
+    "temp_c": 8.900000000000034,
+    "rain_mm": 0.0,
+    "snow_mm": 0.0,
+    "cloud_pct": 40.0
+  },
+  "q50": 3333.0,
+  "q85": 5487.0,
+  "features": [
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "hour",
+    "dow",
+    "weekend",
+    "is_holiday",
+    "temp_c",
+    "rain_mm",
+    "snow_mm",
+    "cloud_pct",
+    "rainy",
+    "snowy",
+    "low_visibility"
+  ],
+  "selected_model": "Random Forest (profondeur 12)"
+}

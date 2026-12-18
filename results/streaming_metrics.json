@@ -1,0 +1,51 @@
+{
+  "rows_emitted": 96,
+  "rows_written": 96,
+  "distinct_timestamps": 96,
+  "alerts": 11,
+  "observed_elevated": 12,
+  "restart_verified": true,
+  "batches": [
+    {
+      "batchId": 0,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 16.528925619834713
+    },
+    {
+      "batchId": 1,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 10.178117048346056,
+      "processedRowsPerSecond": 54.29864253393665
+    },
+    {
+      "batchId": 2,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 8.0,
+      "processedRowsPerSecond": 49.281314168377826
+    },
+    {
+      "batchId": 3,
+      "numInputRows": 24,
+      "inputRowsPerSecond": 8.00266755585195,
+      "processedRowsPerSecond": 29.304029304029307
+    }
+  ],
+  "levels": [
+    {
+      "niveau_prevu": "Eleve",
+      "n": 11,
+      "volume_moyen": 5853.31
+    },
+    {
+      "niveau_prevu": "Faible",
+      "n": 48,
+      "volume_moyen": 1560.24
+    },
+    {
+      "niveau_prevu": "Modere",
+      "n": 37,
+      "volume_moyen": 4488.63
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "spark": "4.0.1",
+  "quality": {
+    "raw_rows": 48204,
+    "exact_duplicates": 17,
+    "distinct_timestamps": 40575,
+    "conflicting_volume_hours": 0,
+    "invalid_temp": 10,
+    "invalid_rain": 1,
+    "null_counts": {
+      "holiday": 0,
+      "temp": 0,
+      "rain_1h": 0,
+      "snow_1h": 0,
+      "clouds_all": 0,
+      "weather_main": 0,
+      "weather_description": 0,
+      "date_time": 0,
+      "traffic_volume": 0
+    },
+    "hourly_rows": 40575,
+    "missing_after_aggregation": {
+      "date_time": 0,
+      "traffic_volume": 0,
+      "temp_c": 10,
+      "rain_mm": 1,
+      "snow_mm": 0,
+      "cloud_pct": 0,
+      "is_holiday": 0,
+      "rainy": 0,
+      "snowy": 0,
+      "low_visibility": 0
+    },
+    "missing_hours": 11976
+  },
+  "summary": {
+    "debut": "2012-10-02 09:00:00",
+    "fin": "2018-09-30 23:00:00",
+    "moyenne": 3290.650474430068,
+    "ecart_type": 1984.7729092722138,
+    "minimum": 0,
+    "maximum": 7280
+  },
+  "splits": {
+    "train": {
+      "n": 25329,
+      "debut": "2012-10-02 09:00:00",
+      "fin": "2016-12-31 23:00:00"
+    },
+    "validation": {
+      "n": 8713,
+      "debut": "2017-01-01 00:00:00",
+      "fin": "2017-12-31 23:00:00"
+    },
+    "test": {
+      "n": 6533,
+      "debut": "2018-01-01 00:00:00",
+      "fin": "2018-09-30 23:00:00"
+    }
+  },
+  "config": {
+    "medians": {
+      "temp_c": 8.900000000000034,
+      "rain_mm": 0.0,
+      "snow_mm": 0.0,
+      "cloud_pct": 40.0
+    },
+    "q50": 3333.0,
+    "q85": 5487.0,
+    "features": [
+      "hour_sin",
+      "hour_cos",
+      "dow_sin",
+      "dow_cos",
+      "month_sin",
+      "month_cos",
+      "hour",
+      "dow",
+      "weekend",
+      "is_holiday",
+      "temp_c",
+      "rain_mm",
+      "snow_mm",
+      "cloud_pct",
+      "rainy",
+      "snowy",
+      "low_visibility"
+    ],
+    "selected_model": "Random Forest (profondeur 12)"
+  },
+  "validation": {
+    "Reference jour-heure": {
+      "mae": 278.66300794314424,
+      "rmse": 461.0014193578558,
+      "r2": 0.9459256765308053
+    },
+    "Regression lineaire": {
+      "mae": 798.5682629935092,
+      "rmse": 1034.2139511127252,
+      "r2": 0.7278506173829651
+    },
+    "Random Forest (profondeur 8)": {
+      "mae": 274.66689882055374,
+      "rmse": 451.62561597717246,
+      "r2": 0.9481028267261602
+    },
+    "Random Forest (profondeur 12)": {
+      "mae": 254.3730138789676,
+      "rmse": 428.52204142911484,
+      "r2": 0.9532767655031337
+    }
+  },
+  "test": {
+    "Reference jour-heure": {
+      "mae": 272.895054439017,
+      "rmse": 473.1336201058612,
+      "r2": 0.9425780909525545
+    },
+    "Random Forest (profondeur 12)": {
+      "mae": 248.36894564007994,
+      "rmse": 442.39395318672297,
+      "r2": 0.9497971500011255
+    }
+  },
+  "classification": {
+    "matrix": [
+      [
+        2996,
+        101,
+        11
+      ],
+      [
+        164,
+        2189,
+        102
+      ],
+      [
+        0,
+        135,
+        835
+      ]
+    ],
+    "classes": [
+      {
+        "niveau": "Faible",
+        "precision": 0.9481012658227848,
+        "rappel": 0.963963963963964,
+        "f1": 0.955966815571155,
+        "support": 3108
+      },
+      {
+        "niveau": "Modere",
+        "precision": 0.902680412371134,
+        "rappel": 0.8916496945010183,
+        "f1": 0.8971311475409836,
+        "support": 2455
+      },
+      {
+        "niveau": "Eleve",
+        "precision": 0.880801687763713,
+        "rappel": 0.8608247422680413,
+        "f1": 0.8706986444212721,
+        "support": 970
+      }
+    ],
+    "accuracy": 0.9214755854890556,
+    "macro_f1": 0.9079322025111369
+  },
+  "timing_seconds": {
+    "Regression lineaire": 2.11,
+    "Random Forest (profondeur 8)": 5.65,
+    "Random Forest (profondeur 12)": 20.56
+  },
+  "duration_seconds": 53.38
+}

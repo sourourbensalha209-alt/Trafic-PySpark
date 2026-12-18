@@ -1,0 +1,11 @@
+VERIFICATION DE L'EXECUTION
+PySpark: 4.0.1; Python: 3.12.16; Java: 21.
+Entraînement exécuté sur le jeu UCI original: 48204 lignes, 40575 heures.
+Modèle retenu: Random Forest (profondeur 12).
+Test 2018: 6533 heures; MAE 248.3689; RMSE 442.3940; R2 0.9498.
+Streaming: 96 lignes émises, 96 lignes Parquet, 96 heures distinctes, 11 alertes.
+4 micro-batches de 24 lignes; reprise avec checkpoint vérifiée: True.
+Lecture analytique du Parquet: exécutée avec succès.
+Génération des graphiques: exécutée avec succès.
+Tests PySpark (unittest): test_aggregation_and_outlier OK; test_congestion_boundaries OK; test_shared_features OK.
+Notebook: cellules Python syntaxiquement vérifiées; scripts appelés vérifiés par exécution.
